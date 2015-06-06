@@ -42,5 +42,6 @@ This is a list of all the currently available framework modules.
 * ArmA 3 End Screen
 * Call Mission
 * Voiper Spectate
+* AI Skill
 
 [**Making your first mission**](https://github.com/dklollol/Olsen-Framework/wiki/Making your first mission)
