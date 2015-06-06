@@ -5,17 +5,17 @@ Example:
     sleep (60);
 
 # Ending the mission
-To end the mission **ENDMISSION(TEXT)** is used, where **TEXT** is the text displayed on the top of the **end screen**. You can see an example of the **end screen** and read more about it here: [End screen](https://github.com/dklollol/Olsen-Framework-Arma-3/wiki/End-screen).
+To end the mission **"TEXT" call FNC_EndMission;** is used, where **TEXT** is the text displayed on the top of the **end screen**. You can see an example of the **end screen** and read more about it here: [End screen](https://github.com/dklollol/Olsen-Framework-Arma-3/wiki/End-screen).
 
 You can use **`<br/>`** to make line breaks, like pressing enter, in the end screen text.
 
-When calling **ENDMISSION** it must be called from the inside of an [**exitWith**](http://community.bistudio.com/wiki/exitWith) not a [**then**](http://community.bistudio.com/wiki/then).
+When calling **FNC_EndMission** it must be called from the inside of an [**exitWith**](http://community.bistudio.com/wiki/exitWith) not a [**then**](http://community.bistudio.com/wiki/then).
 
 Destruction example:
 
     if (!(alive UAZ)) exitWith {
 
-        ENDMISSION("BLUFOR has destroyed the UAZ");
+        "BLUFOR has destroyed the UAZ" call FNC_EndMission;
 
     };
 _If the UAZ is dead, then the mission ends with "BLUFOR has destroyed the UAZ"._
@@ -30,7 +30,7 @@ Inline example: _EVAC A and EVAC B is not valid code._
 
     if (!(alive HVT) && (EVAC A || EVAC B)) exitWith {
 
-        ENDMISSION("BLUFOR has executed the HVT and successfully evacuated");
+        "BLUFOR has executed the HVT and successfully evacuated" call FNC_EndMission;
 
     };
 _If the HVT is dead and BLUFOR has evacuated from point A or point B, then the mission ends with "BLUFOR has executed the HVT and successfully evacuated"._
@@ -42,11 +42,11 @@ Nesting example: _BLUFORCASUALTY is not valid code._
 
         if (BLUFORCASUALTY < 35) exitWith {
 
-            ENDMISSION("BLUFOR has executed the HVT without too many casualties");
+            "BLUFOR has executed the HVT without too many casualties" call FNC_EndMission;
 
         } else {
 
-            ENDMISSION("BLUFOR has executed the HVT and fucked up");
+            "BLUFOR has executed the HVT and fucked up" call FNC_EndMission;
 
         };
 
@@ -62,31 +62,21 @@ Example:
 
     if (!(alive UAZ)) exitWith {
 
-        ENDMISSION("BLUFOR has destroyed the UAZ");
+        "BLUFOR has destroyed the UAZ" call FNC_EndMission;
 
     };
 
 # Casualty condition
-The casualty percentage of a team can be retrieved with **CASUALITYCHECK(TEAM, VARIABLE)**. The casualty percentage can be used to end the mission or to determine how well the mission was completed.
+The casualty percentage of a team can be retrieved with **_teamCasualty = "TEAM" call FNC_CasualtyPercentage;**. The casualty percentage can be used to end the mission or to determine how well the mission was completed.
 
 **TEAM** is the framework name for the team.
 
-**VARIABLE** is the variable name where the casualty percentage will be stored.
-
 Example:
 
-    CASUALITYCHECK("WEST", _westCasualty);
+    _westCasualty = "USMC" call FNC_CasualtyPercentage;
 
     if (_westCasualty >= 50) exitWith {
 
-        ENDMISSION("OPFOR DECISIVE VICTORY<br/>BLUFOR has retreated due to casualties."); 
+        "OPFOR DECISIVE VICTORY<br/>BLUFOR has retreated due to casualties." call FNC_EndMission; 
 
     };
-
-# Area condition
-Comming soon!
-# Waypoint condition
-Comming soon!
-
-# Item condition
-Comming soon!
