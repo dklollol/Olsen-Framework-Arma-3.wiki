@@ -10,19 +10,19 @@ The Arma 3 coding community is riddled with **bad code** based on **guess work**
 
 # Framework structure
 Overview of the file structure in the framework, also being an index into the framework.
-* core (Nothing to do here)
+* core
 * [modules](https://github.com/dklollol/Olsen-Framework/wiki/modules)
 * [customization](https://github.com/dklollol/Olsen-Framework/wiki/customization)
 * [utility](https://github.com/dklollol/Olsen-Framework/wiki/utility)
-* init.sqf (Nothing to do here)
-* [description.ext] (Nothing to do here)
+* init.sqf
+* description.ext
 
 # Built in features
 The following features are currently hard coded into the framework so you will have to work with the framework implementation.
 * Automatically turns on ACE Medical
 * [End Screen](https://github.com/dklollol/Olsen-Framework/wiki/End screen)
 * [End Conditions](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf)
-* Spectating (Nothing to do here)
+* Spectating
 * [Briefing](https://github.com/dklollol/Olsen-Framework/wiki/briefing.sqf)
 * [Infantry Custom Gear](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf)
 * [Vehicle Custom Gear](https://github.com/dklollol/Olsen-Framework/wiki/vehGear.sqf)
