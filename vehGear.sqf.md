@@ -4,9 +4,9 @@ To **give** a vehicle a **custom loadout** you use **[this, "LOADOUT"] call FNC_
 
 Example:
 
-    [this, "HUMMVEE"] call FNC_VehicleGearScript;
+    [this, "KamAZ"] call FNC_VehicleGearScript;
 
-![example](http://i42.tinypic.com/9gfpmv.png)
+![example](http://i.imgur.com/tZVGdcy.png)
 
 # Switch structure
 The vehicle gear script uses a **case switch** to separate the vehicle loadouts. A **switch** basically takes an **input** and compares it to all the **cases** until it spots a match and executes the matched loadout. The **case switch** uses **custom text names** to differentiate the loadouts.
@@ -28,36 +28,25 @@ Example: _LOADOUT is not valid code._
 # Making a vehicle loadout
 When making a **vehicle loadout** there are **2 approaches**, to **clean out everything** already in the vehicle, or just to **add additional** equipment to whats already inside the vehicle. To **clear out** the inventory **CLEARCARGO** is used.
 
-[All ACE classnames](http://browser.six-projects.net/cfg_weapons)
+[ACE3 classnames](http://ace3mod.com/wiki/missionmaker/classnames.html)
 
-[All UO classnames](http://forums.unitedoperations.net/index.php/topic/18422-updated-uo-classlist/)
+[UO classnames](http://forums.unitedoperations.net/index.php/topic/18422-updated-uo-classlist/)
 
-To **add magazines** use **ADDMAGAZINECARGO(MAGAZINE, AMMOUNT)**.
+To add a single item use **```["CLASSNAME"] call FNC_AddItemVehicle;```**.
 
-To **add weapons** use **ADDWEAPONCARGO(WEAPON, AMMOUNT)**.
+To add multiple items use **```["CLASSNAME", AMOUNT] call FNC_AddItemVehicle;```**.
 
-**Clean out** example:
+To add **random** items use **```[["CLASSNAME1", "CLASSNAME2"], AMOUNT, "uniform"] call FNC_AddItemVehicleRandom;```**.
 
-    case "UAZ": {
+Advanced random items syntax **```[[["CASE1_AMMO", random(2, 6)], ["CASE1_WEAPON"]], [["CASE2_AMMO", random(1, 4)], ["CASE2_WEAPON"]]] call FNC_AddItemVehicleRandom;```**.  
+_You can have as many **cases** and **items per cases** as you like._
 
-        CLEARCARGO;
+Example:
 
-        ADDWEAPONCARGO("ACE_AK74M_Kobra", 2);
+    case "KamAZ": {
 
-        ADDMAGAZINECARGO("30Rnd_545x39_AK", 20);
+        ["arifle_Katiba_C_ACO_pointer_F", 5] call FNC_AddItemVehicle;
 
-    };
-
-![example](http://s4.postimg.org/dwrsw0tkt/uaz.png)
-
-**Add additional** example:
-
-    case "HUMMVEE": {
-
-        ADDWEAPONCARGO("ACE_M16A4_EOT", 3);
-
-        ADDMAGAZINECARGO("ACE_30Rnd_556x45_S_Stanag", 20);
+        ["30Rnd_65x39_caseless_green", 20] call FNC_AddItemVehicle;
 
     };
-
-![example](http://s16.postimg.org/504l27dwl/humvee.png)
