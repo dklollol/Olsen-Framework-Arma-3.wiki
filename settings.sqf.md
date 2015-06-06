@@ -1,11 +1,11 @@
 The settings.sqf file handles the **settings** for the framework itself.
 
 # The time limit
-The time limit is in **seconds** and it is built into the framework since the mission **has to have** a time limit.
+The time limit is in **minutes** and it is built into the framework since the mission **has to have** a time limit. You can however disable it by setting it to 0.
 
-Example: _25 min = 60 seconds * 25_
+Example: 25 minutes
 
-    timeLimit = 60 * 25;
+    FW_TimeLimit = 25;
 
 # View distances
 There are **lots of things to consider** when setting the view distances because it is a **huge performance factor** for both the **client** and **server** and the view distance **has to be set for both of them separately**. The **server** and **client** should have **the same view distance** for the most balanced and realistic experience.
@@ -36,4 +36,4 @@ Example:
     };
 
 # Setting up teams
-About setting up the teams please read about the [end screen.](https://github.com/dklollol/Olsen-Framework/wiki/End%20screen)
+About setting up the teams please read about the [end screen](https://github.com/dklollol/Olsen-Framework-Arma-3/wiki/End-screen).
