@@ -1,38 +1,38 @@
-The end screen is showed when the mission has been completed based on the [customization\endConditions.sqf](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf).
+The end screen is showed when the mission has been completed based on the [[endConditions.sqf]].
 
 # End scenario
-The end screen comes up when **ENDMISSION(TEXT)** is called from the [customization\endConditions.sqf](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf).
+The end screen comes up when **"TEXT" call FNC_EndMission** is called from the [[endConditions.sqf]].
 
 You can use **`<br/>`** to make line breaks, just like pressing enter, in the end screen text.
 
 Example: 
 
-    ENDMISSION("BLUFOR WIN!");
+    "BLUFOR WIN!" call FNC_EndMission;
 
 # Setting up teams
-The teams displayed on the end screen are configured in [customization\settings.sqf](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf) with **ADDPLAYABLETEAM(TEAM, NAME)** for **players** and **ADDAITEAM(TEAM, NAME)** for **ai's**. 
+The teams displayed on the end screen are configured in [[settings.sqf]] with **[SIDE, "TEAMNAME", "player"] call FNC_AddTeam** for **players** and **[SIDE, "TEAMNAME", "ai"] call FNC_AddTeam** for **ai's**. 
 
-**TEAM** is the actual Arma 2 team ([west](http://community.bistudio.com/wiki/west), [east](http://community.bistudio.com/wiki/east), [resistance](http://community.bistudio.com/wiki/resistance), [civilian](http://community.bistudio.com/wiki/civilian)). 
+**SIDE** is the actual Arma 3 team ([west](http://community.bistudio.com/wiki/west), [east](http://community.bistudio.com/wiki/east), [resistance](http://community.bistudio.com/wiki/resistance), [civilian](http://community.bistudio.com/wiki/civilian)). 
 
-**NAME** is the **framework name** for the team, that is displayed on the end screen.
+**TEAMNAME** is the **framework name** for the team, that is displayed on the end screen.
 
 Example:
 
-    ADDPLAYABLETEAM(west, "USMC");
+    [west, "NATO", "player"] call FNC_AddTeam;
     
-    ADDAITEAM(east, "VDV");
+    [east, "CSAT", "ai"] call FNC_AddTeam;
     
-    ADDAITEAM(resistance, "PMC");
+    [independent, "AAF", "ai"] call FNC_AddTeam;
     
-    ADDAITEAM(civilian, "Utes civilians");
+    [civilian, "Altis Locals", "ai"] call FNC_AddTeam;
 
 # Tracking vehicles
-To add **vehicles** or **static weapons** to be tracked by the end screen you use **[this, NAME, TEAM] call TRACKASSET** in the init of the unit on the editor. The **TEAM** has to corresponding with the **framework name** of the team. 
+To add **vehicles** or **static weapons** to be tracked by the end screen you use **[this, NAME, TEAM] call FNC_TrackAsset** in the init of the unit on the editor. The **TEAM** has to corresponding with the **framework name** of the team. 
 
 Example:
 
-    [this, "Humvee M2", "USMC"] call TRACKASSET;
+    [this, "M-ATV", "NATO"] call TRACKASSET;
 
-    [this, "UAZ DShKM", "VDV"] call TRACKASSET;
+    [this, "KamAZ Truck", "CSAT"] call TRACKASSET;
 
 ![End screen example](http://i40.tinypic.com/1rw2ft.png)
