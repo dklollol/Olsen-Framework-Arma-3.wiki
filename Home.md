@@ -43,16 +43,4 @@ This is a list of all the currently available framework modules.
 * Call Mission
 * Voiper Spectate
 
-# [Making your first mission](https://github.com/dklollol/Olsen-Framework/wiki/Making your first mission)
-
-#Community made content
-
-## Modules
-
-## ORBATs
-[ORBATs made by the community] (https://github.com/dklollol/Olsen-Framework/wiki/ORBATS)
-
-# TODO:
-[https://github.com/dklollol/Olsen-Framework/wiki/utility](https://github.com/dklollol/Olsen-Framework/wiki/utility)
-
-[https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf)
+[**Making your first mission**](https://github.com/dklollol/Olsen-Framework/wiki/Making your first mission)
