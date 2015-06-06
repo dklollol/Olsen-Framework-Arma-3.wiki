@@ -11,22 +11,22 @@ The Arma 3 coding community is riddled with **bad code** based on **guess work**
 # Framework structure
 Overview of the file structure in the framework, also being an index into the framework.
 * core
-* [modules](https://github.com/dklollol/Olsen-Framework/wiki/modules)
-* [customization](https://github.com/dklollol/Olsen-Framework/wiki/customization)
-* [utility](https://github.com/dklollol/Olsen-Framework/wiki/utility)
+* [[modules|Modules]]
+* [[customization|Customization]]
+* [[utility|Utility]]
 * init.sqf
 * description.ext
 
 # Built in features
 The following features are currently hard coded into the framework so you will have to work with the framework implementation.
 * Automatically turns on ACE Medical
-* [End Screen](https://github.com/dklollol/Olsen-Framework/wiki/End screen)
-* [End Conditions](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf)
+* [[End Screen]]
+* [[End Conditions|endConditions.sqf]]
 * Spectating
-* [Briefing](https://github.com/dklollol/Olsen-Framework/wiki/briefing.sqf)
-* [Infantry Custom Gear](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf)
-* [Vehicle Custom Gear](https://github.com/dklollol/Olsen-Framework/wiki/vehGear.sqf)
-* [Time-Limit](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf)
+* [[Briefing|briefing.sqf]]
+* [[Infantry Custom Gear|gear.sqf]]
+* [[Vehicle Custom Gear|vehGear.sqf]]
+* [[Time-Limit|settings.sqf]]
 
 # Current modules
 This is a list of all the currently available framework modules.
@@ -44,4 +44,4 @@ This is a list of all the currently available framework modules.
 * Voiper Spectate
 * AI Skill
 
-[**Making your first mission**](https://github.com/dklollol/Olsen-Framework/wiki/Making your first mission)
+**[[Making your first mission|Making your first mission]]**
