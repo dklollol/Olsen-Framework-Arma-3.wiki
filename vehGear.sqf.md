@@ -1,10 +1,10 @@
 The vehGear.sqf file is used to set the **inventory** of **vehicles**.
 
-To **give** a vehicle a **custom loadout** you use **[this, LOADOUT] call VEHGEARSCRIPT**, in the **initialization field** of the vehicle, where **LOADOUT** is the **custom text name** of the loadout.
+To **give** a vehicle a **custom loadout** you use **[this, "LOADOUT"] call FNC_VehicleGearScript**, in the **initialization field** of the vehicle, where **LOADOUT** is the **custom text name** of the loadout.
 
 Example:
 
-    [this, "HUMMVEE"] call VEHGEARSCRIPT;
+    [this, "HUMMVEE"] call FNC_VehicleGearScript;
 
 ![example](http://i42.tinypic.com/9gfpmv.png)
 
