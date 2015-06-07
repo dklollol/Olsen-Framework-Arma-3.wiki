@@ -2,232 +2,263 @@
 
 # Part 1. Setting up mission
 
-### Start by picking a map in the single player editor.
-![image](http://i58.tinypic.com/10sceiu.png)
+### Create a new multiplayer, select an island and open it in the editor.
+![image](http://i.imgur.com/fbUEO9y.png)
 
 ### Save the mission, at the moment the name does not matter.
-![image](http://i57.tinypic.com/20usac1.png)
+![image](http://i.imgur.com/Yl1gDUo.png)
 
-### Find the mission in %UserProfile%\Documents\ArmA 2\missions\
-![image](http://i59.tinypic.com/14m9o92.png)
+### Find the mission in %UserProfile%\Documents\ArmA 3\MPMissions\
+![image](http://i.imgur.com/n6TgeHk.png)
 
-### [Download the framework](https://github.com/dklollol/Olsen-Framework/archive/master.zip) and add it to the mission. Dont overwrite mission.sqm.
-![image](http://i61.tinypic.com/2r5dgqw.png)
+### [Download the framework](https://github.com/dklollol/Olsen-Framework-Arma-3/releases) and add it to the mission folder.
+![image](http://i.imgur.com/NIINLi4.png)
 
 # Part 2. Setting up the playable units
 
 ### Now that the framework is installed start by putting down the command element. Set them to playable and set special to none.
-![image](http://i57.tinypic.com/1y6f4j.png)
+![image](http://i.imgur.com/7IIlw2s.png)
 
-### Write the description and setup the [gear script](https://github.com/dklollol/Olsen-Framework/wiki/gear.sqf) and [group name](https://github.com/dklollol/Olsen-Framework/wiki/Group%20names) and set the rank for each unit in the command element.
-![image](http://i62.tinypic.com/v79jy0.png)
+### Write the description and setup the [[gear script|gear.sqf]] and [[group name|group names]] and set the rank for each unit in the command element.
+![image](http://i.imgur.com/NNXfLZM.png)
 
 ### Write their gear cases. _(Full gear script example)_
 
     #include "core\gearCore.sqf" //DO NOT REMOVE
 
-    #define BASIC \
-    ADDWEAPON("ACE_Map"); \
-    ADDWEAPON("ItemWatch"); \
-    ADDWEAPON("ItemCompass"); \
-    ADDWEAPON("ACRE_PRC343"); \
-    ADDWEAPON("ACE_Earplugs"); \
-    PACKIFAK(1, 1, 0); \
-    ADDMAGAZINES("ACE_Morphine", 1); \
-    ADDMAGAZINES("ACE_Epinephrine", 1);
+    ["U_B_CombatUniform_mcam"] call FNC_AddItem;
+    ["H_HelmetB_black"] call FNC_AddItem;
+
+    ["NVGoggles"] call FNC_AddItem;
+    ["ItemCompass"] call FNC_AddItem;
+    ["ItemWatch"] call FNC_AddItem;
+    ["ItemMap"] call FNC_AddItem;
 
     switch (_type) do {
         case "CO": {
-            BASIC;
-            ADDWEAPON("ItemGPS");
-            ADDWEAPON("ACE_Map_Tools");
-            ADDWEAPON("Binocular");
-            ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 4);
-            ADDMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
-            ADDWEAPON("ACE_M4A1_C");
-            ADDMAGAZINES("7Rnd_45ACP_1911", 2);
-            ADDWEAPON("Colt1911");
-            ADDMAGAZINES("SmokeShellGreen", 1);
-            ADDMAGAZINES("SmokeShell", 1);
-            ADDWEAPON("ACRE_PRC117F");
-            ADDRUCKMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 4);
-            ADDRUCKMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
-            ADDRUCKMAGAZINES("SmokeShell", 1);
-            ADDRUCKMAGAZINES("SmokeShellGreen", 1);
+            ["V_PlateCarrier3_rgr"] call FNC_AddItem;
+            ["B_Kitbag_mcamo"] call FNC_AddItem;
+
+            ["11Rnd_45ACP_Mag", 3, "uniform"] call FNC_AddItem;
+
+            ["ACRE_PRC148", 1, "vest"] call FNC_AddItem;
+            ["30Rnd_65x39_caseless_mag", 8, "vest"] call FNC_AddItem;
+            ["SmokeShell", 2, "vest"] call FNC_AddItem;
+            ["HandGrenade", 2, "vest"] call FNC_AddItem;
+
+            ["30Rnd_65x39_caseless_mag_Tracer", 3, "backpack"] call FNC_AddItem;
+            ["30Rnd_65x39_caseless_mag", 3, "backpack"] call FNC_AddItem;
+            ["FlareWhite_F", 2, "backpack"] call FNC_AddItem;
+            ["SmokeShellRed", 2, "backpack"] call FNC_AddItem;
+            ["SmokeShellGreen", 2, "backpack"] call FNC_AddItem;
+            ["Chemlight_green", 5, "backpack"] call FNC_AddItem;
+            ["Chemlight_red", 5, "backpack"] call FNC_AddItem;
+            ["ACE_morphine", 1, "uniform"] call FNC_AddItem;
+
+            ["Rangefinder"] call FNC_AddItem;
+
+            ["arifle_MX_Hamr_pointer_F"] call FNC_AddItem;
+            ["hgun_Pistol_heavy_01_MRD_F"] call FNC_AddItem;
         };
 
         case "2IC": {
-            BASIC;
-            ADDWEAPON("ItemGPS");
-            ADDWEAPON("ACE_Map_Tools");
-            ADDWEAPON("Binocular");
-            ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 4);
-            ADDMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
-            ADDWEAPON("ACE_M4A1_C");
-            ADDMAGAZINES("15Rnd_9x19_M9", 2);
-            ADDWEAPON("M9");
-            ADDMAGAZINES("SmokeShellGreen", 1);
-            ADDMAGAZINES("SmokeShell", 1);
-            ADDWEAPON("ACRE_PRC117F");
-            ADDRUCKMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 4);
-            ADDRUCKMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
-            ADDRUCKMAGAZINES("SmokeShell", 1);
-            ADDRUCKMAGAZINES("SmokeShellGreen", 1);
+            ["V_PlateCarrier2_rgr"] call FNC_AddItem;
+            ["B_Kitbag_mcamo"] call FNC_AddItem;
+
+            ["30Rnd_65x39_caseless_mag", 8, "vest"] call FNC_AddItem;
+            ["SmokeShell", 2, "vest"] call FNC_AddItem;
+            ["HandGrenade", 2, "vest"] call FNC_AddItem;
+
+            ["30Rnd_65x39_caseless_mag_Tracer", 2, "backpack"] call FNC_AddItem;
+            ["30Rnd_65x39_caseless_mag", 3, "backpack"] call FNC_AddItem;
+            ["SmokeShellRed", 1, "backpack"] call FNC_AddItem;
+            ["SmokeShellGreen", 1, "backpack"] call FNC_AddItem;
+            ["Chemlight_green", 2, "backpack"] call FNC_AddItem;
+            ["Chemlight_red", 2, "backpack"] call FNC_AddItem;
+            ["ACE_morphine", 1, "uniform"] call FNC_AddItem;
+
+            ["Binocular"] call FNC_AddItem;
+
+            ["arifle_MX_Hamr_pointer_F"] call FNC_AddItem;
         };
 
         case "MEDIC": {
-            BASIC;
-            ADDMAGAZINES("ACE_Tourniquet", 1);
-            ADDMAGAZINES("ACE_Medkit", 6);
-            ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 8);
-            ADDWEAPON("ACE_M16A4_EOT");
-            ADDMAGAZINES("SmokeShell", 4);
-            ADDWEAPON("ACE_Rucksack_MOLLE_Green_Medic");
-            ADDRUCKMAGAZINES("ACE_Medkit", 6);
-            ADDRUCKMAGAZINES("ACE_Epinephrine", 12);
-            ADDRUCKMAGAZINES("ACE_Morphine", 12);
-            ADDRUCKMAGAZINES("ACE_LargeBandage", 8);
-            ADDRUCKMAGAZINES("ACE_Bandage", 16);
-            ADDRUCKMAGAZINES("ACE_Tourniquet", 2);
+            ["V_PlateCarrier3_rgr"] call FNC_AddItem;
+            ["B_Carryall_mcamo"] call FNC_AddItem;
+
+            ["30Rnd_65x39_caseless_mag", 8, "vest"] call FNC_AddItem;
+            ["SmokeShell", 2, "vest"] call FNC_AddItem;
+            ["HandGrenade", 2, "vest"] call FNC_AddItem;
+
+            ["30Rnd_65x39_caseless_mag", 3, "backpack"] call FNC_AddItem;
+            ["FlareWhite_F", 2, "backpack"] call FNC_AddItem;
+            ["SmokeShellRed", 2, "backpack"] call FNC_AddItem;
+            ["SmokeShellGreen", 2, "backpack"] call FNC_AddItem;
+            ["Chemlight_green", 2, "backpack"] call FNC_AddItem;
+            ["Chemlight_red", 2, "backpack"] call FNC_AddItem;
+
+            ["ACE_fieldDressing", 10, "backpack"] call FNC_AddItem;
+            ["ACE_packingBandage", 10, "backpack"] call FNC_AddItem;
+            ["ACE_elasticBandage", 10, "backpack"] call FNC_AddItem;
+            ["ACE_tourniquet", 5, "backpack"] call FNC_AddItem;
+            ["ACE_morphine", 10, "backpack"] call FNC_AddItem;
+            ["ACE_epinephrine", 10, "backpack"] call FNC_AddItem;
+            ["ACE_salineIV_250", 3, "backpack"] call FNC_AddItem;
+            ["ACE_quikclot", 5, "backpack"] call FNC_AddItem;
+
+            ["arifle_MX_ACO_pointer_F"] call FNC_AddItem;
         };
     };
 
+    ["ACRE_PRC343", 1, "uniform"] call FNC_AddItem;
+    ["ACE_EarPlugs", 1, "uniform"] call FNC_AddItem;
+
+    ["ACE_fieldDressing", 3, "uniform"] call FNC_AddItem;
+    ["ACE_packingBandage", 1, "uniform"] call FNC_AddItem;
+    ["ACE_elasticBandage", 1, "vest"] call FNC_AddItem;
+    ["ACE_tourniquet", 1, "vest"] call FNC_AddItem;
+
 ### Create the first squad, with its squad leader and 1 fireteam.
-![image](http://i60.tinypic.com/33cu14g.png)
-![image](http://i57.tinypic.com/jl4hnr.png)
-![image](http://i59.tinypic.com/1zgrgq9.png)
+![image](http://i.imgur.com/eVEGobW.png)
+![image](http://i.imgur.com/RFJbf9i.png)
+![image](http://i.imgur.com/3kP4y8L.png)
 
 ### Write their gear cases.
 
     case "SL": {
-        BASIC;
-        ADDWEAPON("ItemGPS");
-        ADDWEAPON("ACE_Map_Tools");
-        ADDWEAPON("Binocular");
-        ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 7);
-        ADDMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
-        ADDWEAPON("ACE_M16A4_EOT");
-        ADDMAGAZINES("HandGrenade_West", 2);
-        ADDMAGAZINES("SmokeShellGreen", 1);
-        ADDMAGAZINES("SmokeShell", 1);
-        ADDWEAPON("ACRE_PRC117F");
-        ADDRUCKMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 4);
-        ADDRUCKMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
-        ADDRUCKMAGAZINES("SmokeShell", 1);
-        ADDRUCKMAGAZINES("SmokeShellGreen", 1);
+ 		["V_PlateCarrier3_rgr"] call FNC_AddItem;
+		["B_Kitbag_mcamo"] call FNC_AddItem;
+
+		["11Rnd_45ACP_Mag", 3, "uniform"] call FNC_AddItem;
+
+		["ACRE_PRC148", 1, "vest"] call FNC_AddItem;
+		["30Rnd_65x39_caseless_mag", 8, "vest"] call FNC_AddItem;
+		["SmokeShell", 2, "vest"] call FNC_AddItem;
+		["HandGrenade", 2, "vest"] call FNC_AddItem;
+
+		["30Rnd_65x39_caseless_mag_Tracer", 3, "backpack"] call FNC_AddItem;
+		["30Rnd_65x39_caseless_mag", 3, "backpack"] call FNC_AddItem;
+		["FlareWhite_F", 2, "backpack"] call FNC_AddItem;
+		["SmokeShellRed", 2, "backpack"] call FNC_AddItem;
+		["SmokeShellGreen", 2, "backpack"] call FNC_AddItem;
+		["Chemlight_green", 5, "backpack"] call FNC_AddItem;
+		["Chemlight_red", 5, "backpack"] call FNC_AddItem;
+		["ACE_morphine", 1, "uniform"] call FNC_AddItem;
+
+		["Rangefinder"] call FNC_AddItem;
+
+		["arifle_MX_Hamr_pointer_F"] call FNC_AddItem;
+		["hgun_Pistol_heavy_01_MRD_F"] call FNC_AddItem;
     };
 
     case "FL": {
-        BASIC;
-        ADDWEAPON("Binocular");
-        ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 7);
-        ADDMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
-        ADDMAGAZINES("1Rnd_HE_M203", 4);
-        ADDWEAPON("ACE_M16A4_EOT_GL");
-        ADDMAGAZINES("1Rnd_Smoke_M203", 2);
-        ADDMAGAZINES("HandGrenade_West", 2);
-        ADDMAGAZINES("SmokeShell", 2);
-        ADDWEAPON("ACE_CharliePack");
-        ADDRUCKMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 5);
-        ADDRUCKMAGAZINES("ACE_30Rnd_556x45_T_Stanag", 1);
-        ADDRUCKMAGAZINES("1Rnd_HE_M203", 12);
-        ADDRUCKMAGAZINES("1Rnd_Smoke_M203", 6);
+ 		["V_PlateCarrier2_rgr"] call FNC_AddItem;
+		["B_Kitbag_mcamo"] call FNC_AddItem;
+
+		["30Rnd_65x39_caseless_mag", 8, "vest"] call FNC_AddItem;
+		["SmokeShell", 2, "vest"] call FNC_AddItem;
+		["HandGrenade", 2, "vest"] call FNC_AddItem;
+
+		["30Rnd_65x39_caseless_mag_Tracer", 2, "backpack"] call FNC_AddItem;
+		["30Rnd_65x39_caseless_mag", 3, "backpack"] call FNC_AddItem;
+		["SmokeShellRed", 1, "backpack"] call FNC_AddItem;
+		["SmokeShellGreen", 1, "backpack"] call FNC_AddItem;
+		["Chemlight_green", 2, "backpack"] call FNC_AddItem;
+		["Chemlight_red", 2, "backpack"] call FNC_AddItem;
+		["ACE_morphine", 1, "uniform"] call FNC_AddItem;
+
+		["Binocular"] call FNC_AddItem;
+
+		["arifle_MX_Hamr_pointer_F"] call FNC_AddItem;
     };
 
     case "AT": {
-        BASIC;
-        ADDMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 8);
-        ADDWEAPON("ACE_M16A4_EOT");
-        ADDMAGAZINES("HandGrenade_West", 2);
-        ADDMAGAZINES("SmokeShell", 2);
-        ADDWEAPON("ACE_CharliePack");
-        ADDRUCKMAGAZINES("ACE_30Rnd_556x45_S_Stanag", 6);
-        ADDONBACKWEAPON("ACE_M136_CSRS");
+ 		["V_PlateCarrier2_rgr"] call FNC_AddItem;
+
+		["30Rnd_65x39_caseless_mag", 7, "vest"] call FNC_AddItem;
+		["SmokeShell", 2, "vest"] call FNC_AddItem;
+		["HandGrenade", 2, "vest"] call FNC_AddItem;
+
+		["Chemlight_green", 2, "vest"] call FNC_AddItem;
+		["Chemlight_red", 2, "vest"] call FNC_AddItem;
+
+		["arifle_MX_ACO_pointer_F"] call FNC_AddItem;
+		["launch_NLAW_F"] call FNC_AddItem;
     };
     
     case "AR": {
-        BASIC;
-        ADDWEAPON("ACE_SpareBarrel");
-        ADDMAGAZINES("ACE_200Rnd_556x45_T_M249", 4);
-        ADDWEAPON("ACE_M249_AIM");
-        ADDMAGAZINES("HandGrenade_West", 2);
-        ADDMAGAZINES("SmokeShell", 2);
-        ADDWEAPON("ACE_CharliePack");
+  		["V_PlateCarrier2_rgr"] call FNC_AddItem;
+		["B_Kitbag_mcamo"] call FNC_AddItem;
+
+		["200Rnd_65x39_cased_Box_Tracer", 1, "vest"] call FNC_AddItem;
+		["SmokeShell", 2, "vest"] call FNC_AddItem;
+		["HandGrenade", 2, "vest"] call FNC_AddItem;
+
+		["200Rnd_65x39_cased_Box_Tracer", 1, "backpack"] call FNC_AddItem;
+		["SmokeShellRed", 1, "backpack"] call FNC_AddItem;
+		["SmokeShellGreen", 1, "backpack"] call FNC_AddItem;
+		["Chemlight_green", 2, "backpack"] call FNC_AddItem;
+		["Chemlight_red", 2, "backpack"] call FNC_AddItem;
+
+		["LMG_Mk200_MRCO_F"] call FNC_AddItem;
+		["bipod_01_F_blk"] call FNC_AddItem;
     };
     
     case "MARKSMAN": {
-        BASIC;
-        ADDWEAPON("Binocular");
-        ADDMAGAZINES("20Rnd_762x51_DMR", 7);
-        ADDMAGAZINES("ACE_20Rnd_762x51_T_DMR", 1);
-        ADDWEAPON("DMR");
-        ADDMAGAZINES("15Rnd_9x19_M9", 4);
-        ADDWEAPON("M9");
-        ADDMAGAZINES("HandGrenade_West", 2);
-        ADDMAGAZINES("SmokeShell", 2);
-        ADDWEAPON("ACE_CharliePack");
-        ADDRUCKMAGAZINES("20Rnd_762x51_DMR", 5);
-        ADDRUCKMAGAZINES("ACE_20Rnd_762x51_T_DMR", 1);
+		["V_PlateCarrier2_rgr"] call FNC_AddItem;
+		["B_Kitbag_mcamo"] call FNC_AddItem;
+
+		["30Rnd_65x39_caseless_mag", 7, "vest"] call FNC_AddItem;
+		["SmokeShell", 2, "vest"] call FNC_AddItem;
+		["HandGrenade", 2, "vest"] call FNC_AddItem;
+
+		["30Rnd_65x39_caseless_mag_Tracer", 2, "backpack"] call FNC_AddItem;
+		["30Rnd_65x39_caseless_mag", 3, "backpack"] call FNC_AddItem;
+		["SmokeShellRed", 1, "backpack"] call FNC_AddItem;
+		["SmokeShellGreen", 1, "backpack"] call FNC_AddItem;
+		["Chemlight_green", 2, "backpack"] call FNC_AddItem;
+		["Chemlight_red", 2, "backpack"] call FNC_AddItem;
+
+		["arifle_MXM_F"] call FNC_AddItem;
+		["optic_Arco"] call FNC_AddItem;
+		["acc_pointer_IR"] call FNC_AddItem;
+		["bipod_01_F_blk"] call FNC_AddItem;
     };
 
-### Copy the first fireteam to make the second fireteam and make them playable. Then link them to the squad leader, using the F2 group tool with drag and drop, in the right order.
-![image](http://i61.tinypic.com/ht8tgm.png)
-![image](http://i60.tinypic.com/4iztk3.png)
-![image](http://i59.tinypic.com/161neq0.png)
+### Add more units by copying the existing ones, this way you simply have to correct the gear types and group names.
 
-### To finish the platoon make 2 copies of the squad and correct their group names and description and make them playable.
-![image](http://i62.tinypic.com/15wmo7s.png)
-![image](http://i60.tinypic.com/30rv7ys.png)
-
-### At last you set the max players in the [description.ext](https://github.com/dklollol/Olsen-Framework/wiki/description.ext)
+### Set the max players in [[missionSettings.hpp]]
 
     maxPlayers = 30;
 
-![image](http://i58.tinypic.com/9u0z0g.png)
+![image](http://i.imgur.com/wbyFFkR.png)
 
 # Part 3. Setting up the AI's
 
-### Start by forming up your playable units.
-![image](http://i60.tinypic.com/ftnbs2.png)
+### Put down the ai units.
+![image](http://i.imgur.com/pEPvxFx.jpg)
 
-### Next put down the ai units.
-![image](http://i62.tinypic.com/110km6t.jpg)
+### Next is to add some assets but first we must customize the [team names](https://github.com/dklollol/Olsen-Framework-Arma-3/wiki/End-screen#setting-up-teams). 
 
-### Next is to add some assets but first we must customize the [team names](https://github.com/dklollol/Olsen-Framework/wiki/End%20screen#wiki-setting-up-teams). 
+    [west, "NATO", "player"] call FNC_AddTeam;
 
-    ADDPLAYABLETEAM(west, "US Army");
+    [east, "CSAT", "ai"] call FNC_AddTeam;
 
-    ADDAITEAM(east, "Russian Armed Forces");
+![image](http://i.imgur.com/fbwtscf.png)
 
-![image](http://i60.tinypic.com/27y49ys.png)
+### With the teams setup we can now add assets for [tracking](https://github.com/dklollol/Olsen-Framework-Arma-3/wiki/End-screen#tracking-vehicles).
 
-### With the teams setup we can now add assets for [tracking](https://github.com/dklollol/Olsen-Framework/wiki/End%20screen#wiki-tracking-vehicles).
+    [this, "KamAZ Truck", "CSAT"] call FNC_TrackAsset;
 
-    [this, "BTR-70", "Russian Armed Forces"] call TRACKASSET;
+![image](http://i.imgur.com/IFo7spo.png)
 
-![image](http://i57.tinypic.com/eqa3w3.png) 
+### At last we will be adding a truck as a mission objective, to reference it in the end conditions we will call it OBJECTIVE.
 
-### At last we will be adding a truck as a mission objective, to reference it in the end conditions we will call it TRUCK.
-
-    [this, "Ural 4320 Fuel truck (Objective)", "Russian Armed Forces"] call TRACKASSET;
-
-![image](http://i58.tinypic.com/30k8sjd.png)
-
-### To demonstrate the [vehicle gear script](https://github.com/dklollol/Olsen-Framework/wiki/vehGear.sqf), we will use it to clear the cargo of the fuel truck.
-
-    case "TRUCK": {
-        CLEARCARGO;
-    };
-
-For the truck:
-
-    [this, "TRUCK"] call VEHGEARSCRIPT;
-
-![image](http://i61.tinypic.com/jtrs5h.png)
+![image](http://i.imgur.com/FvcXGSq.png)
 
 # Part 4. Writing the briefing
 
-### Now that the scenario has been setup the [briefing](https://github.com/dklollol/Olsen-Framework/wiki/briefing.sqf) can be written.
+### Now that the scenario has been setup the [[briefing|briefing.sqf]].
 
     NEWTAB("Game Mastering") //This is shown for everyone
     This mission is not designed for game mastering and should only be manipulated for technical, administrative or diagnostic purposes.
@@ -235,7 +266,7 @@ For the truck:
 
     NEWTAB("VI. Mission notes:") //This is shown for everyone
     Time limit: 45 minutes<br/>
-    Olsen Framework V2.0
+    Olsen Framework
     ENDTAB;
 
     switch (side player) do { //Checks what team the player is on
@@ -262,20 +293,20 @@ For the truck:
     ENDTAB;
 
     NEWTAB("II. Mission:")
-    1. Clear Schlagte from enemy forces.
-    2. Destroy the fuel truck parked inside Schlagte.
+    1. Clear Agia Marina from enemy forces.
+    2. Destroy the truck parked inside Agia Marina.
     ENDTAB;
 
     NEWTAB("B. Friendly Forces:")
-    The friendly forces consists of a full platoon of US Army Light Infantry.
+    The friendly forces consists of a full platoon of NATO Light Infantry.
     ENDTAB;
 
     NEWTAB("A. Enemy Forces:")
-    The enemy forces consists of a small platoon of well equipped Russian reservists ready for their first taste of action.
+    The enemy forces consists of a small platoon of well equipped CSAT reservists ready for their first taste of action.
     ENDTAB;
 
     NEWTAB("I. Situation:")
-    Operation SPARROW is fully underway and your platoon has been tasked with clearing Schlagte and destroying the fuel truck, to halt their mobilization across the frontline.
+    Operation SPARROW is fully underway and your platoon has been tasked with clearing Agia Marina and destroying a truck, to halt their mobilization across the frontline.
     ENDTAB;
 
     }; //End of west case
@@ -284,112 +315,62 @@ For the truck:
 
 # Part 5. Setting up the end conditions
 
-### We start by making the first [end condition](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf) for the [destruction](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf#wiki-destruction-condition) of the fuel truck.
+### We start by making the first [[end condition|endConditions.sqf]] for the [destruction](https://github.com/dklollol/Olsen-Framework-Arma-3/wiki/endConditions.sqf#destruction-condition) of the truck.
 
-    if (!(alive TRUCK)) exitWith {
-        ENDMISSION("The US Army have destroyed the fuel truck.");
+    if (!(alive OBJECTIVE)) exitWith {
+        "The NATO forces have destroyed the fuel truck." call FNC_EndMission;
     };
 
-### Next we make a second [end condition](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf) for [clearing](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf#wiki-area-condition) Schlagte.
+### Next we make a second [[end condition|endConditions.sqf]] for eliminating CSAT forces.
 
-    AREAAICOUNT(east, RADIUS, OBJECT, _schlagte);
+    _eastCasualty = "CSAT" call FNC_CasualtyPercentage;
 
-    if (_schlagte == 0) exitWith {
-        ENDMISSION("The US Army have cleared the town of Schlagte.");
+    if (_eastCasualty >= 95) exitWith {
+        "The NATO forces have aliminated the CSAT forces." call FNC_EndMission;
     };
-
-### First we make an game logic called SCHLAGTE so that the mission knows from where to check.
-
-    AREAAICOUNT(east, RADIUS, SCHLAGTE, _schlagte);
-
-![image](http://i61.tinypic.com/1zlak4o.png)
-
-### Next we use a trigger to estimate the RADIUS for the [end condition](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf), don't forget to remove the trigger afterwards.
-
-    AREAAICOUNT(east, 200, SCHLAGTE, _schlagte);
-
-![image](http://i58.tinypic.com/5wfpcz.png)
-
-### Now we need to [link](https://github.com/dklollol/Olsen-Framework/wiki/endConditions.sqf#wiki-linking-conditions) the end conditions so that both have to be completed for the mission to end.
-
-    if (!(alive TRUCK)) then {
-        AREAAICOUNT(east, 200, SCHLAGTE, _schlagte);
-
-        if (_schlagte == 0) exitWith {
-            ENDMISSION("The US Army have cleared the town of Schlagte and destroyed the fuel truck.");
-        };
-    };
-
-![image](http://i58.tinypic.com/70klsn.png)
 
 ### At last we add a casualty check at 70% to end the mission if everything goes horribly wrong.
 
-    CASUALTYCHECK("US Army", _westCasualty);
+    _westCasualty = "NATO" call FNC_CasualtyPercentage;
 
     if (_westCasualty >= 70) exitWith {
-        ENDMISSION("The US Army has retreated due to high casualties."); 
+        "NATO forces took too many casualties." call FNC_EndMission;
     };
-
-![image](http://i60.tinypic.com/2hefzmq.png)
 
 # Part 6. Finishing up the mission
 
-### Now we decide what modules to use in the mission. In this case we don't need the radio scrambler, since its coop, and we don't want extended revive.
+### Now we decide what modules to use in the mission.
 
-    // ADDMODULE("radio scrambler");
+    #include "start_text\root.sqf"
+    #include "jip_teleport\root.sqf"
+    #include "start_with_earplugs\root.sqf"
 
-    // ADDMODULE("extended revive");
+### Next we correct the [[time limit|settings.sqf]] to match the briefing.
 
-    ADDMODULE("time sync");
+    FW_TimeLimit = 45; //Time limit in minutes
 
-    ADDMODULE("start text");
+### Next we customize the modules\start_text\settings.sqf of the start text module to fit the scenario.
 
-    ADDMODULE("safe spawn");
+    case west: { //If player is west he receives this message
 
-    ADDMODULE("jip teleport");
+		_startTextArray = [
+			["TITLEQUOTE", "Agia Marina Assault"],
+			["TEXT", "Stratis Airfield"],
+			["DATETIME"]
+		];
 
-### Next we correct the [time limit](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf) to match the briefing.
+	}; //End of west case
 
-    timeLimit = 60 * 45; //Time limit in seconds - 60 seconds * 45 = 2700 seconds = 45 min
-
-### Next we customize the modules\start text\settings.sqf of the start text module to fit the scenario.
-
-    // AREA
-    // Text displayed at the start showing what area of the map you spawned in.
-    #define AREA "South of Schlagte"
-
-    // MAP
-    // Text displayed at the start showing what map your playing.
-    #define MAP "Schwemlitz"
-
-![image](http://i60.tinypic.com/2z8vz1f.png)
-
-### For example if you wanted to make a mission with low visibility you would have to change the view distance in the [customization\settings.sqf](https://github.com/dklollol/Olsen-Framework/wiki/settings.sqf#wiki-view-distances).
-
-    if (isServer) then {
-
-        setViewDistance 1000; //View distance for the server (the ai's)
-
-    };
-
-    if (!isDedicated) then {
-
-        setViewDistance 1000; //View distance for the player
-        
-        missionNamespace setVariable ["ace_viewdistance_limit", 1000]; //The limit the player can change his view distance to
-        
-    };
+![image](http://i.imgur.com/L19C3Iv.png)
 
 ### Now we write the description for the mission and name the mission. Also remember to set the date and time of day.
 
-    CO30_Fuel_on_fire_V1
+    CO30 Agia Marina Assault V1
     
-    JIP, NO RESPAWN, 45 MIN LIMIT, TOWN ASSUALT, US VS RU
+    JIP, NO RESPAWN, 45 MIN LIMIT, TOWN ASSUALT, NATO vs CSAT
 
-![image](http://i59.tinypic.com/2e34yt0.png)
+![image](http://i.imgur.com/by0gvOS.png)
 
-### At last we rename the mission folder to the new mission name and now its ready to be exported to multiplayer.
+### Rename the mission folder to the new mission name and now its ready to be exported to multiplayer.
 
-![image](http://i61.tinypic.com/34o520w.png)
-
-### You can download this test mission [here](https://dl.dropboxusercontent.com/u/3999976/CO30_Fuel_on_fire_V1.WL_Route191.rar) to assist you with using the guide.
+    CO30_Agia_Marina_Assault_V1
