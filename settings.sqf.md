@@ -36,4 +36,4 @@ Example:
     };
 
 # Setting up teams
-About setting up the teams please read about the [end screen](https://github.com/dklollol/Olsen-Framework-Arma-3/wiki/End-screen).
+About setting up the teams please read about the [[end screen]].
