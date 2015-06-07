@@ -5,7 +5,7 @@ Example:
     sleep (60);
 
 # Ending the mission
-To end the mission **"TEXT" call FNC_EndMission;** is used, where **TEXT** is the text displayed on the top of the **end screen**. You can see an example of the **end screen** and read more about it here: [End screen](https://github.com/dklollol/Olsen-Framework-Arma-3/wiki/End-screen).
+To end the mission **"TEXT" call FNC_EndMission;** is used, where **TEXT** is the text displayed on the top of the **end screen**. You can see an example of the **end screen** and read more about it here: [[End screen]].
 
 You can use **`<br/>`** to make line breaks, like pressing enter, in the end screen text.
 
