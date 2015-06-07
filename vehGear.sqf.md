@@ -32,6 +32,8 @@ When making a **vehicle loadout** there are **2 approaches**, to **clean out eve
 
 [UO classnames](http://forums.unitedoperations.net/index.php/topic/18422-updated-uo-classlist/)
 
+To clear the gear of a vehicle use **```_vehicle call FNC_RemoveAllVehicleGear;```**.
+
 To add a single item use **```["CLASSNAME"] call FNC_AddItemVehicle;```**.
 
 To add multiple items use **```["CLASSNAME", AMOUNT] call FNC_AddItemVehicle;```**.
@@ -44,6 +46,8 @@ _You can have as many **cases** and **items per cases** as you like._
 Example:
 
     case "KamAZ": {
+
+        _vehicle call FNC_RemoveAllVehicleGear;
 
         ["arifle_Katiba_C_ACO_pointer_F", 5] call FNC_AddItemVehicle;
 
