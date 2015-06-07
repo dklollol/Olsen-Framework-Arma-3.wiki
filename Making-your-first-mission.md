@@ -2,7 +2,7 @@
 
 # Part 1. Setting up mission
 
-### Create a new multiplayer, select an island and open it in the editor.
+### Create a new multiplayer game, select an island and open it in the editor.
 ![image](http://i.imgur.com/fbUEO9y.png)
 
 ### Save the mission, at the moment the name does not matter.
