@@ -26,6 +26,8 @@
 
     #include "core\gearCore.sqf" //DO NOT REMOVE
 
+    _unit call FNC_RemoveAllGear;
+
     ["U_B_CombatUniform_mcam"] call FNC_AddItem;
     ["H_HelmetB_black"] call FNC_AddItem;
 
