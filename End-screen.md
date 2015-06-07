@@ -31,8 +31,8 @@ To add **vehicles** or **static weapons** to be tracked by the end screen you us
 
 Example:
 
-    [this, "M-ATV", "NATO"] call TRACKASSET;
+    [this, "M-ATV", "NATO"] call FNC_TrackAsset;
 
-    [this, "KamAZ Truck", "CSAT"] call TRACKASSET;
+    [this, "KamAZ Truck", "CSAT"] call FNC_TrackAsset;
 
 ![End screen example](http://i40.tinypic.com/1rw2ft.png)
