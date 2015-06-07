@@ -32,6 +32,8 @@ When making a **loadout** if you give the unit the **magazines** for the weapon,
 
 [UO classnames](http://forums.unitedoperations.net/index.php/topic/18422-updated-uo-classlist/)
 
+To clear the gear of a unit use **```_unit call FNC_RemoveAllGear;```**.
+
 To add a single item **anywhere** use **```["CLASSNAME"] call FNC_AddItem;```**.
 
 To add multiple items **anywhere** use **```["CLASSNAME", AMOUNT] call FNC_AddItem;```**.
@@ -48,6 +50,8 @@ Advanced random items syntax **```[[["CASE1_AMMO", random(2, 6)], ["CASE1_WEAPON
 _You can have as many **cases** and **items per cases** as you like._
 
 **Example:**
+
+    _unit call FNC_RemoveAllGear;
 
     case "SL": {
         // SL Only //
