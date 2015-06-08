@@ -43,5 +43,6 @@ This is a list of all the currently available framework modules.
 * Call Mission
 * Voiper Spectate
 * AI Skill
+* Auto track AI assets
 
 **[[Making your first mission|Making your first mission]]**
