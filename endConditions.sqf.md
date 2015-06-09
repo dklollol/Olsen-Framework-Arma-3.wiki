@@ -80,3 +80,16 @@ Example:
         "OPFOR DECISIVE VICTORY<br/>BLUFOR has retreated due to casualties." call FNC_EndMission; 
 
     };
+
+# Count Area condition
+The ammount of units within a certain distance to an object can be retrieved with <br/> **[SIDE,RADIUS,OBJECT] call FNC_AreaCount**. The ammount can be used to check if a certain area has been cleaned.
+
+Example:
+
+    _westCount = [west,300,Gamelogic1] call FNC_AreaCount;
+
+    if(_westCount <= 0) exitWith {
+
+         "OPFOR DECISIVE VICTORY<br/>No Blufor remaining in OBJ." call FNC_EndMission;
+
+    };
