@@ -3,7 +3,7 @@ This framework is made as a tool for **[United Operations](http://forums.unitedo
 
 ## Code Editor
 I highly recommend using a code editor like [**Notepad++**](http://notepad-plus-plus.org/download/). It will help you spot errors in your code by using syntax highlighting. You can download a plugin for Notepad++ that is specifically made for ArmA 3 code but, setting Notepad++ language to **C++** should be sufficient.  
-As an alternative you can also use [**Sublime Text**](http://www.sublimetext.com/2), it also has a plugin for SQF syntax highlighting.
+As an alternative you can also use [**Sublime Text**](http://www.sublimetext.com/2) or [**Atom**](https://atom.io/), it also has a plugin for SQF syntax highlighting.
 
 ## Important Note
 The Arma 3 coding community is riddled with **bad code** based on **guess work** and **trial and error**. So if you need a feature for your mission that is not in the framework, post it on the [**issue tracker**](https://github.com/dklollol/Olsen-Framework-Arma-3/issues) and let me make a framework compatible module, so that **others can benefit** from the feature.
@@ -16,6 +16,7 @@ Overview of the file structure in the framework, also being an index into the fr
 * [[utility|Utility]]
 * init.sqf
 * description.ext
+* preinit.sqf
 
 # Built in features
 The following features are currently hard coded into the framework so you will have to work with the framework implementation.
