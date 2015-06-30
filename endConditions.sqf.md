@@ -40,7 +40,7 @@ Nesting example: _BLUFORCASUALTY is not valid code._
 
     if (!(alive HVT)) then {
 
-        if (BLUFORCASUALTY < 35) exitWith {
+        if (BLUFORCASUALTY < 35) then {
 
             "BLUFOR has executed the HVT without too many casualties" call FNC_EndMission;
 
