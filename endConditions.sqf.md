@@ -38,7 +38,7 @@ _If the HVT is dead and BLUFOR has evacuated from point A or point B, then the m
 ## Nesting
 Nesting example: _BLUFORCASUALTY is not valid code._
 
-    if (!(alive HVT)) then {
+    if (!(alive HVT)) exitwith {
 
         if (BLUFORCASUALTY < 35) then {
 
