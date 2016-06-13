@@ -1,3 +1,5 @@
+> WARNING: The GearScript have changed, and some of the information on this page is out of date. - It will be updated shortly.
+
 The gear.sqf file is used to set the **inventory** of **unit**.
 
 To **give** a unit a **custom loadout** you use **[this, "LOADOUT", "GROUPNAME"] call FNC_GearScript**, in the **initialization field** of the unit, where **LOADOUT** is the **custom text name** of the loadout and **GROUPNAME** is the [[group name|Group names]].
