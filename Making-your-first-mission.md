@@ -13,7 +13,7 @@
 ### Now that the framework is installed you need to add playable characters. For that you can either use [Compositions](http://www.unitedoperations.net/wiki/Compositions) made by other users or make one yourself. 
 
 ### Write the description and setup the [[gear script|gear.sqf]] and [[group name|group names]] and set the rank for each unit. Make sure all units are set as playable and their init fields match with example below.
-![image](http://imgur.com/YpvC2fC.png)
+![image](http://imgur.com/zhMBlQh.png)
 
 ### Now we will set up gear script. First, navigate to customization\loadouts folder and create new file that matches faction name you are adding gear script to.
 ![image](http://imgur.com/1RkvkcP.png)
