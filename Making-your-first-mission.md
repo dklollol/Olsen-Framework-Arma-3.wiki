@@ -97,6 +97,6 @@
 
 ### Now we write the description for the mission and name the mission. Also remember to set the date and time of day. Make sure your settings match ones below, otherwise some framework elements might have undefined behavior, for example spectator script.
 
-![image](http://imgur.com/c3JiSt8.jpg)
+![image](http://imgur.com/qTUa6Iq.png)
 
 ### Resave the mission with new mission name. It will create new folder with ONLY mission file. MOVE ALL FILES EXCEPT mission.sqm FROM OLD FOLDER TO A NEW ONE. Load mission again to check for any issues. Once it's ready, export mission to multiplayer through 3D editor. You will be able to find it's pbo file in MPMissions folder in your Arma directory.
