@@ -21,13 +21,13 @@
 ### For Framework to detect new file we need to add it's entry to gear.sqf file in customization folder
 ![image](http://imgur.com/6ofRlZI.png)
 
-### Now we must add `#define package "NATO_"` to the top of file, it's loadout name prefix. Next, we define item groups that will be used often, later on it will save a lot of space and make file smaller and easier to read. (see one of default loadout files on how to do it)
+### Now we must add `#define package "NATO_"` to the top of your loadout file, it will be the name prefix. Next, we define item groups that will be used often. Later it will save a lot of space and make file smaller and easier to read. (see one of default loadout files on how to do it)
 
 ### Write gear cases for every unit type, again look into one of example files to see how it's done
 
 # Part 3. Setting up the AI's
 
-### Put down the ai units. If you want to place units inside buildings, it's important you put `this disableAI "PATH"; this setUnitPos "UP"` in their init fields, to make them behave in more realistic manner when in CQB environment. (first command stops AI and prevents them from, for example, running off rooftops. Second one forces set stance, "UP" "MIDDLE" "DOWN" available)
+### Put down the AI units. If you want to place units inside buildings, it's important you put `this disableAI "PATH"; this setUnitPos "UP"` in their init fields, to make them behave in more realistic manner when in CQB environment. (first command forces AI to stop and prevents them from, for example, running off rooftops. Second one forces set stance, "UP" "MIDDLE" "DOWN" available)
 ![image](http://imgur.com/xvPIhRa.jpg)
 
 ### Next we customize time limit and [team names](https://github.com/dklollol/Olsen-Framework-Arma-3/wiki/End-screen#setting-up-teams) in settings.sqf. 
@@ -95,7 +95,7 @@
 
 ![image](http://i.imgur.com/L19C3Iv.png)
 
-### Now we write the description for the mission and name the mission. Also remember to set the date and time of day. Make sure your settings match ones below, otherwise some framework elements might have undefined behavior, for example spectator script.
+### Now we write the description for the mission and name the mission. Also remember to set the date and time of day. Make sure respawn settings match ones below, otherwise some framework elements might have undefined behavior, for example spectator script.
 
 ![image](http://imgur.com/qTUa6Iq.png)
 
