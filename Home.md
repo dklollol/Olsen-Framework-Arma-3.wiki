@@ -30,6 +30,7 @@ The following features are currently hard coded into the framework so you will h
 
 # Current modules
 This is a list of all the currently available framework modules.
+
 Modules that are ON by default:
 * Anti-ND
 * Auto track AI assets
@@ -39,6 +40,7 @@ Modules that are ON by default:
 * JIP Teleport
 * Start on safe
 * Start with earplugs
+
 
 Remaining modules:
 * End screen
@@ -60,4 +62,5 @@ Remaining modules:
 * Start text
 * Task control
 
-**[[Making your first mission|Making your first mission]]**
+___
+#***[[Making your first mission|Making your first mission]]***
