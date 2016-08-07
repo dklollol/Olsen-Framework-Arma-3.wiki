@@ -6,4 +6,3 @@ The customization folder contains all the files necessary to customize the frame
 * [[vehGear.sqf]]
 * [[briefing.sqf]]
 * [[gear.sqf]]
-* [[missionSettings.hpp]]
