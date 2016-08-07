@@ -75,25 +75,8 @@
 
 # Part 6. Finishing up the mission
 
-### Now we decide what modules to use in the mission.
+### Now we decide what modules to use in the mission. To do that, open \modules\settings.sqf file and comment/uncomment different lines. To change settings for each module, navigate to it's folder and edit settings.sqf.
 
-    #include "start_text\root.sqf"
-    #include "jip_teleport\root.sqf"
-    #include "start_with_earplugs\root.sqf"
-
-### Next we customize the modules\start_text\settings.sqf of the start text module to fit the scenario.
-
-    case west: { //If player is west he receives this message
-
-		_startTextArray = [
-			["TITLEQUOTE", "Agia Marina Assault"],
-			["TEXT", "Stratis Airfield"],
-			["DATETIME"]
-		];
-
-	}; //End of west case
-
-![image](http://i.imgur.com/L19C3Iv.png)
 
 ### Now we write the description for the mission and name the mission. Also remember to set the date and time of day. Make sure respawn settings match ones below, otherwise some framework elements might have undefined behavior, for example spectator script.
 
