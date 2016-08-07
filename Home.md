@@ -20,7 +20,6 @@ Overview of the file structure in the framework, also being an index into the fr
 
 # Built in features
 The following features are currently hard coded into the framework so you will have to work with the framework implementation.
-* Automatically turns on ACE Medical
 * [[End Screen]]
 * [[End Conditions|endConditions.sqf]]
 * Spectating
@@ -31,19 +30,34 @@ The following features are currently hard coded into the framework so you will h
 
 # Current modules
 This is a list of all the currently available framework modules.
-* Framework Menu
-* Start Text
-* JIP Teleport
-* Marker Control
-* AO Limit
-* Setup Timer
-* Start with earplugs
-* Start on safe
-* Start on radio channel
-* ArmA 3 End Screen
-* Call Mission
-* Voiper Spectate
-* AI Skill
+Modules that are ON by default:
+* Anti-ND
 * Auto track AI assets
+* Disconnected player body removal
+* Vanilla EG spectator
+* Interact menu debug
+* JIP Teleport
+* Start on safe
+* Start with earplugs
+
+Remaining modules:
+* End screen
+* AI Skill
+* AO Limit
+* ACRE Babel setup
+* Call Mission
+* Capture zone
+* Mission parameters
+* Extract
+* Hostage
+* Marker control
+* Radio channel names
+* Radio scrambler
+* Setup timer
+* Start in parachute
+* Start on radio channel
+* Start on team color
+* Start text
+* Task control
 
 **[[Making your first mission|Making your first mission]]**
