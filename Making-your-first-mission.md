@@ -1,6 +1,6 @@
 [Did you read the introduction?](https://github.com/dklollol/Olsen-Framework/wiki#introduction)
 
-# Part 1. Setting up mission
+# Part 1. Setting up mission using Olsen Framework
 
 ### Open 3D editor, choose a map you want your mission to take place on and save it under temporary name.
 ![image](http://imgur.com/N2YMzb2.jpg)
@@ -15,13 +15,13 @@
 ### Write the description and setup the [[gear script|gear.sqf]] and [[group name|group names]] and set the rank for each unit. Make sure all units are set as playable and their init fields match with example below.
 ![image](http://imgur.com/zhMBlQh.png)
 
-### Now we will set up gear script. First, navigate to customization\loadouts folder and create new file that matches faction name you are adding gear script to.
+### Now we will set up gear script. First, navigate to customization\loadouts folder, create new file and name it with your faction name.
 ![image](http://imgur.com/1RkvkcP.png)
 
 ### For Framework to detect new file we need to add it's entry to gear.sqf file in customization folder
 ![image](http://imgur.com/6ofRlZI.png)
 
-### Now we must add `#define package "NATO_"` to the top of your loadout file, it will be the name prefix. Next, we define item groups that will be used often. Later it will save a lot of space and make file smaller and easier to read. (see one of default loadout files on how to do it)
+### Now we must add `#define package "NATO_"` to the top of your loadout file (in this case NATO.sqf), it will be the name prefix. Next, we define item groups that will be used often. Later it will save a lot of space and make file smaller and easier to read. (see one of default loadout files on how to do it)
 
 ### Write gear cases for every unit type, again look into one of example files to see how it's done
 
