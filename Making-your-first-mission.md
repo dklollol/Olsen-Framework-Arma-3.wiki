@@ -21,7 +21,7 @@
 ### For Framework to detect new file we need to add it's entry to gear.sqf file in customization folder
 ![image](http://imgur.com/6ofRlZI.png)
 
-### Now we must add `#define package "NATO_"` to the top of your loadout file (in this case NATO.sqf), it will be the name prefix. Next, we define item groups that will be used often. Later it will save a lot of space and make file smaller and easier to read. (see one of default loadout files on how to do it)
+### Now we must add `#define package "NATO_"` to the top of your loadout file (in this case NATO.sqf), it will be the name prefix, as seen in Part 2 unit edit field ("_NATO_\_CO"). Next, we define item groups that will be used often. Later it will save a lot of space and make file smaller and easier to read. (see one of default loadout files on how to do it)
 
 ### Write gear cases for every unit type, again look into one of example files to see how it's done
 
