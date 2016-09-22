@@ -1,4 +1,4 @@
-[Did you read the introduction?](https://github.com/dklollol/Olsen-Framework/wiki#introduction)
+[Did you read the introduction?](https://github.com/dklollol/Olsen-Framework-Arma-3/wiki#introduction)
 
 # Part 1. Setting up mission using Olsen Framework
 
