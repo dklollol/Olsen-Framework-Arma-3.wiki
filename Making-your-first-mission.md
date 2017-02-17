@@ -78,7 +78,7 @@
 ### Now we decide what modules to use in the mission. To do that, open \modules\settings.sqf file and comment/uncomment different lines. To change settings for each module, navigate to it's folder and edit settings.sqf.
 
 
-### Now we write the description for the mission and name the mission. Also remember to set the date and time of day. Make sure respawn settings match ones below, otherwise some framework elements might have undefined behavior, for example spectator script.
+### Next we set the mission description and name via Edit Multiplayer menu in Eden editor. Make sure Enable AI box is unchecked and respawn settings match ones below, otherwise some framework elements might have undefined behavior, for example spectator script.
 
 ![image](http://imgur.com/qTUa6Iq.png)
 
