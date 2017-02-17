@@ -47,7 +47,7 @@
 
 # Part 4. Writing the briefing
 
-### Now that the scenario has been setup the [[briefing|briefing.sqf]]. See [UO Briefing Guidelines](http://www.unitedoperations.net/wiki/Briefing_Guidelines) for sample briefing.
+### Now that the scenario has been setup, write the [[briefing|briefing.sqf]]. See [UO Briefing Guidelines](http://www.unitedoperations.net/wiki/Briefing_Guidelines) for sample briefing.
 
 # Part 5. Setting up the end conditions
 
