@@ -27,7 +27,7 @@
 
 # Part 3. Setting up the AI's
 
-### Put down the AI units. If you want to place units inside buildings, it's important you put `this disableAI "PATH"; this setUnitPos "UP"` in their init fields, to make them behave in more realistic manner when in CQB environment. (first command forces AI to stop and prevents them from, for example, running off rooftops. Second one forces set stance, "UP" "MIDDLE" "DOWN" available)
+### Put down the AI units. If you want to place units inside buildings, it's important you add `this disableAI "PATH"; this setUnitPos "UP"` to their init fields, to make them behave in more realistic manner when in CQB environment. (first command forces AI to stop and prevents them from, for example, running off rooftops. Second one forces set stance, "UP" "MIDDLE" "DOWN" available)
 ![image](http://imgur.com/xvPIhRa.jpg)
 
 ### Next we customize time limit and [team names](https://github.com/dklollol/Olsen-Framework-Arma-3/wiki/End-screen#setting-up-teams) in settings.sqf. 
