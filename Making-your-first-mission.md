@@ -75,7 +75,7 @@
 
 # Part 6. Finishing up the mission
 
-### Now we decide what modules to use in the mission. To do that, open \modules\settings.sqf file and comment/uncomment different lines. To change settings for each module, navigate to it's folder and edit settings.sqf.
+### Now we decide what modules to use in the mission. To do that, open \modules\modules.sqf file and comment/uncomment different lines. To change settings for each module, navigate to it's folder and edit settings.sqf.
 
 
 ### Next we set the mission description and name via Edit Multiplayer menu in Eden editor. Make sure Enable AI box is unchecked and respawn settings match ones below, otherwise some framework elements might have undefined behavior, for example spectator script.
