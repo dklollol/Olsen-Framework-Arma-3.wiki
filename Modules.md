@@ -16,8 +16,27 @@ Module structure example:
 
     jip teleport
         - init.sqf
+        - root.sqf
         - settings.sqf
         - teleportAction.sqf
+
+### root.sqf
+This file is essential part of any module. It allows the framework to compile init and preinit files. It shouldn't be modified by the user and consists of two parts:
+
+    #ifdef framework
+
+        #include "init.sqf"
+
+    #endif
+
+if module contains `init.sqf`, and:
+
+    #ifdef preinit
+
+        #include "preinit.sqf"
+
+    #endif
+if module contains `preinit.sqf`.
 
 ### init.sqf
 The init.sqf is the **start** of the module, from here **anything** is possible. But if the module has any **settings** then `#include "settings.sqf"` has to be put at the start of the file, so that the **settings** are included.
