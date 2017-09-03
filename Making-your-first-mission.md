@@ -21,10 +21,10 @@
 ### For Framework to detect new file we need to add it's entry to gear.sqf file in customization folder
 ![image](http://imgur.com/6ofRlZI.png)
 
-### Now we must add `#define package "NATO_"` to the top of your loadout file (in this case NATO.sqf), it will be the name prefix, as seen in Part 2 unit edit field ("_NATO_\_CO"). Next, we define item groups that will be used often, for example uniforms, IFAKs, items. Later it will save a lot of space and make file smaller and easier to read. (see [one of default loadout files](https://github.com/dklollol/Olsen-Framework-Arma-3/blob/master/customization/loadouts/USMCRiflePlatoon.sqf) on how to do it).
+### Now we must add `#define package "NATO_"` to the top of your loadout file (in this case NATO.sqf), it will be the name prefix, as seen in Part 2 unit edit field ("_NATO_\_CO"). Next, we define item groups that will be used often, for example uniforms, IFAKs, items. Later it will save a lot of space and make file smaller and easier to read. (see [one of default loadout files](https://github.com/dklollol/Olsen-Framework-Arma-3/blob/master/customization/loadouts/USMCRiflePlatoon.sqf) on how to do it). Write [gear](https://github.com/dklollol/Olsen-Framework-Arma-3/wiki/gear.sqf) cases for every unit type, again look into one of example files to see how it's done.
 ### For making your gearscript, it is highly recommended to use Gear Builder mission located in Utilities folder. To use it, place it in missions folder in your game directory and then run it from sigleplayer scenarios screen in-game.
 
-### Write [gear](https://github.com/dklollol/Olsen-Framework-Arma-3/wiki/gear.sqf) cases for every unit type, again look into one of example files to see how it's done
+
 
 # Part 3. Setting up the AI's
 
